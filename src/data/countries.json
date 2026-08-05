@@ -1,0 +1,4174 @@
+[
+  {
+    "id": "004",
+    "cca3": "AFG",
+    "name": "Afghanistan",
+    "aliases": [
+      "Afghanistan",
+      "Islamic Republic of Afghanistan",
+      "AF",
+      "Afġānistān"
+    ],
+    "latlng": [
+      33,
+      65
+    ],
+    "landBorders": [
+      "IRN",
+      "PAK",
+      "TKM",
+      "UZB",
+      "TJK",
+      "CHN"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "008",
+    "cca3": "ALB",
+    "name": "Albania",
+    "aliases": [
+      "Albania",
+      "Republic of Albania",
+      "AL",
+      "Shqipëri",
+      "Shqipëria",
+      "Shqipnia"
+    ],
+    "latlng": [
+      41,
+      20
+    ],
+    "landBorders": [
+      "MNE",
+      "GRC",
+      "MKD"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "012",
+    "cca3": "DZA",
+    "name": "Algeria",
+    "aliases": [
+      "Algeria",
+      "People's Democratic Republic of Algeria",
+      "DZ",
+      "Dzayer",
+      "Algérie"
+    ],
+    "latlng": [
+      28,
+      3
+    ],
+    "landBorders": [
+      "TUN",
+      "LBY",
+      "NER",
+      "MRT",
+      "MLI",
+      "MAR"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "020",
+    "cca3": "AND",
+    "name": "Andorra",
+    "aliases": [
+      "Andorra",
+      "Principality of Andorra",
+      "AD",
+      "Principat d'Andorra"
+    ],
+    "latlng": [
+      42.5,
+      1.5
+    ],
+    "landBorders": [
+      "FRA",
+      "ESP"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "024",
+    "cca3": "AGO",
+    "name": "Angola",
+    "aliases": [
+      "Angola",
+      "Republic of Angola",
+      "AO",
+      "República de Angola",
+      "ʁɛpublika de an'ɡɔla"
+    ],
+    "latlng": [
+      -12.5,
+      18.5
+    ],
+    "landBorders": [
+      "COG",
+      "COD",
+      "ZMB",
+      "NAM"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "028",
+    "cca3": "ATG",
+    "name": "Antigua and Barbuda",
+    "aliases": [
+      "Antigua and Barbuda",
+      "AG"
+    ],
+    "latlng": [
+      17.05,
+      -61.8
+    ],
+    "landBorders": [],
+    "specialJump": "KNA"
+  },
+  {
+    "id": "032",
+    "cca3": "ARG",
+    "name": "Argentina",
+    "aliases": [
+      "Argentina",
+      "Argentine Republic",
+      "AR",
+      "República Argentina"
+    ],
+    "latlng": [
+      -34,
+      -64
+    ],
+    "landBorders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "051",
+    "cca3": "ARM",
+    "name": "Armenia",
+    "aliases": [
+      "Armenia",
+      "Republic of Armenia",
+      "AM",
+      "Hayastan",
+      "Հայաստանի Հանրապետություն"
+    ],
+    "latlng": [
+      40,
+      45
+    ],
+    "landBorders": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "036",
+    "cca3": "AUS",
+    "name": "Australia",
+    "aliases": [
+      "Australia",
+      "Commonwealth of Australia",
+      "AU"
+    ],
+    "latlng": [
+      -27,
+      133
+    ],
+    "landBorders": [],
+    "specialJump": "TLS"
+  },
+  {
+    "id": "040",
+    "cca3": "AUT",
+    "name": "Austria",
+    "aliases": [
+      "Austria",
+      "Republic of Austria",
+      "AT",
+      "Osterreich",
+      "Oesterreich"
+    ],
+    "latlng": [
+      47.33333333,
+      13.33333333
+    ],
+    "landBorders": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "031",
+    "cca3": "AZE",
+    "name": "Azerbaijan",
+    "aliases": [
+      "Azerbaijan",
+      "Republic of Azerbaijan",
+      "AZ",
+      "Azərbaycan Respublikası"
+    ],
+    "latlng": [
+      40.5,
+      47.5
+    ],
+    "landBorders": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "044",
+    "cca3": "BHS",
+    "name": "Bahamas",
+    "aliases": [
+      "Bahamas",
+      "Commonwealth of the Bahamas",
+      "BS"
+    ],
+    "latlng": [
+      24.25,
+      -76
+    ],
+    "landBorders": [],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "048",
+    "cca3": "BHR",
+    "name": "Bahrain",
+    "aliases": [
+      "Bahrain",
+      "Kingdom of Bahrain",
+      "BH",
+      "Mamlakat al-Baḥrayn"
+    ],
+    "latlng": [
+      26,
+      50.55
+    ],
+    "landBorders": [],
+    "specialJump": "QAT"
+  },
+  {
+    "id": "050",
+    "cca3": "BGD",
+    "name": "Bangladesh",
+    "aliases": [
+      "Bangladesh",
+      "People's Republic of Bangladesh",
+      "BD",
+      "Gônôprôjatôntri Bangladesh"
+    ],
+    "latlng": [
+      24,
+      90
+    ],
+    "landBorders": [
+      "MMR",
+      "IND"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "052",
+    "cca3": "BRB",
+    "name": "Barbados",
+    "aliases": [
+      "Barbados",
+      "BB"
+    ],
+    "latlng": [
+      13.16666666,
+      -59.53333333
+    ],
+    "landBorders": [],
+    "specialJump": "LCA"
+  },
+  {
+    "id": "112",
+    "cca3": "BLR",
+    "name": "Belarus",
+    "aliases": [
+      "Belarus",
+      "Republic of Belarus",
+      "BY",
+      "Bielaruś",
+      "Белоруссия",
+      "Республика Белоруссия"
+    ],
+    "latlng": [
+      53,
+      28
+    ],
+    "landBorders": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "056",
+    "cca3": "BEL",
+    "name": "Belgium",
+    "aliases": [
+      "Belgium",
+      "Kingdom of Belgium",
+      "BE",
+      "België",
+      "Belgie",
+      "Belgien",
+      "Belgique",
+      "Koninkrijk België",
+      "Royaume de Belgique",
+      "Königreich Belgien"
+    ],
+    "latlng": [
+      50.83333333,
+      4
+    ],
+    "landBorders": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "084",
+    "cca3": "BLZ",
+    "name": "Belize",
+    "aliases": [
+      "Belize",
+      "BZ"
+    ],
+    "latlng": [
+      17.25,
+      -88.75
+    ],
+    "landBorders": [
+      "GTM",
+      "MEX"
+    ],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "204",
+    "cca3": "BEN",
+    "name": "Benin",
+    "aliases": [
+      "Benin",
+      "Republic of Benin",
+      "BJ",
+      "République du Bénin"
+    ],
+    "latlng": [
+      9.5,
+      2.25
+    ],
+    "landBorders": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "064",
+    "cca3": "BTN",
+    "name": "Bhutan",
+    "aliases": [
+      "Bhutan",
+      "Kingdom of Bhutan",
+      "BT"
+    ],
+    "latlng": [
+      27.5,
+      90.5
+    ],
+    "landBorders": [
+      "CHN",
+      "IND"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "068",
+    "cca3": "BOL",
+    "name": "Bolivia",
+    "aliases": [
+      "Bolivia",
+      "Plurinational State of Bolivia",
+      "BO",
+      "Buliwya",
+      "Wuliwya",
+      "Bolivia, Plurinational State of",
+      "Estado Plurinacional de Bolivia",
+      "Buliwya Mamallaqta",
+      "Wuliwya Suyu",
+      "Tetã Volívia"
+    ],
+    "latlng": [
+      -17,
+      -65
+    ],
+    "landBorders": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "070",
+    "cca3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "aliases": [
+      "Bosnia and Herzegovina",
+      "Bosnia",
+      "BA",
+      "Bosnia-Herzegovina",
+      "Босна и Херцеговина"
+    ],
+    "latlng": [
+      44,
+      18
+    ],
+    "landBorders": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "072",
+    "cca3": "BWA",
+    "name": "Botswana",
+    "aliases": [
+      "Botswana",
+      "Republic of Botswana",
+      "BW",
+      "Lefatshe la Botswana"
+    ],
+    "latlng": [
+      -22,
+      24
+    ],
+    "landBorders": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "specialJump": "MDG"
+  },
+  {
+    "id": "076",
+    "cca3": "BRA",
+    "name": "Brazil",
+    "aliases": [
+      "Brazil",
+      "Federative Republic of Brazil",
+      "BR",
+      "Brasil",
+      "República Federativa do Brasil"
+    ],
+    "latlng": [
+      -10,
+      -55
+    ],
+    "landBorders": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "096",
+    "cca3": "BRN",
+    "name": "Brunei",
+    "aliases": [
+      "Brunei",
+      "Nation of Brunei, Abode of Peace",
+      "BN",
+      "Brunei Darussalam",
+      "Nation of Brunei",
+      "the Abode of Peace"
+    ],
+    "latlng": [
+      4.5,
+      114.66666666
+    ],
+    "landBorders": [
+      "MYS"
+    ],
+    "specialJump": "PHL"
+  },
+  {
+    "id": "100",
+    "cca3": "BGR",
+    "name": "Bulgaria",
+    "aliases": [
+      "Bulgaria",
+      "Republic of Bulgaria",
+      "BG",
+      "Република България"
+    ],
+    "latlng": [
+      43,
+      25
+    ],
+    "landBorders": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "854",
+    "cca3": "BFA",
+    "name": "Burkina Faso",
+    "aliases": [
+      "Burkina Faso",
+      "BF"
+    ],
+    "latlng": [
+      13,
+      -2
+    ],
+    "landBorders": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "108",
+    "cca3": "BDI",
+    "name": "Burundi",
+    "aliases": [
+      "Burundi",
+      "Republic of Burundi",
+      "BI",
+      "Republika y'Uburundi",
+      "République du Burundi"
+    ],
+    "latlng": [
+      -3.5,
+      30
+    ],
+    "landBorders": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "116",
+    "cca3": "KHM",
+    "name": "Cambodia",
+    "aliases": [
+      "Cambodia",
+      "Kingdom of Cambodia",
+      "KH"
+    ],
+    "latlng": [
+      13,
+      105
+    ],
+    "landBorders": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "120",
+    "cca3": "CMR",
+    "name": "Cameroon",
+    "aliases": [
+      "Cameroon",
+      "Republic of Cameroon",
+      "CM",
+      "République du Cameroun"
+    ],
+    "latlng": [
+      6,
+      12
+    ],
+    "landBorders": [
+      "CAF",
+      "TCD",
+      "COG",
+      "GNQ",
+      "GAB",
+      "NGA"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "124",
+    "cca3": "CAN",
+    "name": "Canada",
+    "aliases": [
+      "Canada",
+      "CA"
+    ],
+    "latlng": [
+      60,
+      -95
+    ],
+    "landBorders": [
+      "USA"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "132",
+    "cca3": "CPV",
+    "name": "Cape Verde",
+    "aliases": [
+      "Cape Verde",
+      "Republic of Cabo Verde",
+      "CV",
+      "República de Cabo Verde"
+    ],
+    "latlng": [
+      16,
+      -24
+    ],
+    "landBorders": [],
+    "specialJump": "GMB"
+  },
+  {
+    "id": "140",
+    "cca3": "CAF",
+    "name": "Central African Republic",
+    "aliases": [
+      "Central African Republic",
+      "CAR",
+      "CF",
+      "République centrafricaine"
+    ],
+    "latlng": [
+      7,
+      21
+    ],
+    "landBorders": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "148",
+    "cca3": "TCD",
+    "name": "Chad",
+    "aliases": [
+      "Chad",
+      "Republic of Chad",
+      "TD",
+      "Tchad",
+      "République du Tchad"
+    ],
+    "latlng": [
+      15,
+      19
+    ],
+    "landBorders": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "152",
+    "cca3": "CHL",
+    "name": "Chile",
+    "aliases": [
+      "Chile",
+      "Republic of Chile",
+      "CL",
+      "República de Chile"
+    ],
+    "latlng": [
+      -30,
+      -71
+    ],
+    "landBorders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "156",
+    "cca3": "CHN",
+    "name": "China",
+    "aliases": [
+      "China",
+      "People's Republic of China",
+      "CN",
+      "Zhōngguó",
+      "Zhongguo",
+      "Zhonghua",
+      "中华人民共和国",
+      "Zhōnghuá Rénmín Gònghéguó"
+    ],
+    "latlng": [
+      35,
+      105
+    ],
+    "landBorders": [
+      "AFG",
+      "BTN",
+      "MMR",
+      "IND",
+      "KAZ",
+      "NPL",
+      "PRK",
+      "KGZ",
+      "LAO",
+      "MNG",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "specialJump": "JPN"
+  },
+  {
+    "id": "170",
+    "cca3": "COL",
+    "name": "Colombia",
+    "aliases": [
+      "Colombia",
+      "Republic of Colombia",
+      "CO",
+      "República de Colombia"
+    ],
+    "latlng": [
+      4,
+      -72
+    ],
+    "landBorders": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "174",
+    "cca3": "COM",
+    "name": "Comoros",
+    "aliases": [
+      "Comoros",
+      "Union of the Comoros",
+      "KM",
+      "Union des Comores",
+      "Udzima wa Komori",
+      "al-Ittiḥād al-Qumurī"
+    ],
+    "latlng": [
+      -12.16666666,
+      44.25
+    ],
+    "landBorders": [],
+    "specialJump": "MDG"
+  },
+  {
+    "id": "188",
+    "cca3": "CRI",
+    "name": "Costa Rica",
+    "aliases": [
+      "Costa Rica",
+      "Republic of Costa Rica",
+      "CR",
+      "República de Costa Rica"
+    ],
+    "latlng": [
+      10,
+      -84
+    ],
+    "landBorders": [
+      "NIC",
+      "PAN"
+    ],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "191",
+    "cca3": "HRV",
+    "name": "Croatia",
+    "aliases": [
+      "Croatia",
+      "Republic of Croatia",
+      "HR",
+      "Hrvatska",
+      "Republika Hrvatska"
+    ],
+    "latlng": [
+      45.16666666,
+      15.5
+    ],
+    "landBorders": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "192",
+    "cca3": "CUB",
+    "name": "Cuba",
+    "aliases": [
+      "Cuba",
+      "Republic of Cuba",
+      "CU",
+      "República de Cuba"
+    ],
+    "latlng": [
+      21.5,
+      -80
+    ],
+    "landBorders": [],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "196",
+    "cca3": "CYP",
+    "name": "Cyprus",
+    "aliases": [
+      "Cyprus",
+      "Republic of Cyprus",
+      "CY",
+      "Kýpros",
+      "Kıbrıs",
+      "Κυπριακή Δημοκρατία",
+      "Kıbrıs Cumhuriyeti"
+    ],
+    "latlng": [
+      35,
+      33
+    ],
+    "landBorders": [],
+    "specialJump": "LBN"
+  },
+  {
+    "id": "203",
+    "cca3": "CZE",
+    "name": "Czechia",
+    "aliases": [
+      "Czechia",
+      "Czech Republic",
+      "CZ",
+      "Česká republika",
+      "Česko"
+    ],
+    "latlng": [
+      49.75,
+      15.5
+    ],
+    "landBorders": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "208",
+    "cca3": "DNK",
+    "name": "Denmark",
+    "aliases": [
+      "Denmark",
+      "Kingdom of Denmark",
+      "DK",
+      "Danmark",
+      "Kongeriget Danmark"
+    ],
+    "latlng": [
+      56,
+      10
+    ],
+    "landBorders": [
+      "DEU"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "262",
+    "cca3": "DJI",
+    "name": "Djibouti",
+    "aliases": [
+      "Djibouti",
+      "Republic of Djibouti",
+      "DJ",
+      "Jabuuti",
+      "Gabuuti",
+      "République de Djibouti",
+      "Gabuutih Ummuuno",
+      "Jamhuuriyadda Jabuuti"
+    ],
+    "latlng": [
+      11.5,
+      43
+    ],
+    "landBorders": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "212",
+    "cca3": "DMA",
+    "name": "Dominica",
+    "aliases": [
+      "Dominica",
+      "Commonwealth of Dominica",
+      "DM",
+      "Dominique",
+      "Wai‘tu kubuli"
+    ],
+    "latlng": [
+      15.41666666,
+      -61.33333333
+    ],
+    "landBorders": [],
+    "specialJump": "LCA"
+  },
+  {
+    "id": "214",
+    "cca3": "DOM",
+    "name": "Dominican Republic",
+    "aliases": [
+      "Dominican Republic",
+      "DO"
+    ],
+    "latlng": [
+      19,
+      -70.66666666
+    ],
+    "landBorders": [
+      "HTI"
+    ],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "180",
+    "cca3": "COD",
+    "name": "DR Congo",
+    "aliases": [
+      "DR Congo",
+      "Democratic Republic of the Congo",
+      "CD",
+      "Congo-Kinshasa",
+      "Congo, the Democratic Republic of the",
+      "Democratic Republic of Congo",
+      "DRC"
+    ],
+    "latlng": [
+      0,
+      25
+    ],
+    "landBorders": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "218",
+    "cca3": "ECU",
+    "name": "Ecuador",
+    "aliases": [
+      "Ecuador",
+      "Republic of Ecuador",
+      "EC",
+      "República del Ecuador"
+    ],
+    "latlng": [
+      -2,
+      -77.5
+    ],
+    "landBorders": [
+      "COL",
+      "PER"
+    ],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "818",
+    "cca3": "EGY",
+    "name": "Egypt",
+    "aliases": [
+      "Egypt",
+      "Arab Republic of Egypt",
+      "EG"
+    ],
+    "latlng": [
+      27,
+      30
+    ],
+    "landBorders": [
+      "ISR",
+      "LBY",
+      "SDN"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "222",
+    "cca3": "SLV",
+    "name": "El Salvador",
+    "aliases": [
+      "El Salvador",
+      "Republic of El Salvador",
+      "SV",
+      "República de El Salvador"
+    ],
+    "latlng": [
+      13.83333333,
+      -88.91666666
+    ],
+    "landBorders": [
+      "GTM",
+      "HND"
+    ],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "226",
+    "cca3": "GNQ",
+    "name": "Equatorial Guinea",
+    "aliases": [
+      "Equatorial Guinea",
+      "Republic of Equatorial Guinea",
+      "GQ",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale",
+      "República da Guiné Equatorial"
+    ],
+    "latlng": [
+      2,
+      10
+    ],
+    "landBorders": [
+      "CMR",
+      "GAB"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "232",
+    "cca3": "ERI",
+    "name": "Eritrea",
+    "aliases": [
+      "Eritrea",
+      "State of Eritrea",
+      "ER",
+      "ሃገረ ኤርትራ",
+      "Dawlat Iritriyá",
+      "ʾErtrā",
+      "Iritriyā"
+    ],
+    "latlng": [
+      15,
+      39
+    ],
+    "landBorders": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "233",
+    "cca3": "EST",
+    "name": "Estonia",
+    "aliases": [
+      "Estonia",
+      "Republic of Estonia",
+      "EE",
+      "Eesti",
+      "Eesti Vabariik"
+    ],
+    "latlng": [
+      59,
+      26
+    ],
+    "landBorders": [
+      "LVA",
+      "RUS"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "748",
+    "cca3": "SWZ",
+    "name": "Eswatini",
+    "aliases": [
+      "Eswatini",
+      "Kingdom of Eswatini",
+      "SZ",
+      "Swaziland",
+      "weSwatini",
+      "Swatini",
+      "Ngwane",
+      "Umbuso weSwatini"
+    ],
+    "latlng": [
+      -26.5,
+      31.5
+    ],
+    "landBorders": [
+      "MOZ",
+      "ZAF"
+    ],
+    "specialJump": "MDG"
+  },
+  {
+    "id": "231",
+    "cca3": "ETH",
+    "name": "Ethiopia",
+    "aliases": [
+      "Ethiopia",
+      "Federal Democratic Republic of Ethiopia",
+      "ET",
+      "ʾĪtyōṗṗyā",
+      "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+    ],
+    "latlng": [
+      8,
+      38
+    ],
+    "landBorders": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "242",
+    "cca3": "FJI",
+    "name": "Fiji",
+    "aliases": [
+      "Fiji",
+      "Republic of Fiji",
+      "FJ",
+      "Viti",
+      "Matanitu ko Viti",
+      "Fijī Gaṇarājya"
+    ],
+    "latlng": [
+      -18,
+      175
+    ],
+    "landBorders": [],
+    "specialJump": "VUT"
+  },
+  {
+    "id": "246",
+    "cca3": "FIN",
+    "name": "Finland",
+    "aliases": [
+      "Finland",
+      "Republic of Finland",
+      "FI",
+      "Suomi",
+      "Suomen tasavalta",
+      "Republiken Finland"
+    ],
+    "latlng": [
+      64,
+      26
+    ],
+    "landBorders": [
+      "NOR",
+      "SWE",
+      "RUS"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "250",
+    "cca3": "FRA",
+    "name": "France",
+    "aliases": [
+      "France",
+      "French Republic",
+      "FR",
+      "République française"
+    ],
+    "latlng": [
+      46,
+      2
+    ],
+    "landBorders": [
+      "AND",
+      "BEL",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "ESP",
+      "CHE"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "266",
+    "cca3": "GAB",
+    "name": "Gabon",
+    "aliases": [
+      "Gabon",
+      "Gabonese Republic",
+      "GA",
+      "République Gabonaise"
+    ],
+    "latlng": [
+      -1,
+      11.75
+    ],
+    "landBorders": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "270",
+    "cca3": "GMB",
+    "name": "Gambia",
+    "aliases": [
+      "Gambia",
+      "Republic of the Gambia",
+      "GM"
+    ],
+    "latlng": [
+      13.46666666,
+      -16.56666666
+    ],
+    "landBorders": [
+      "SEN"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "268",
+    "cca3": "GEO",
+    "name": "Georgia",
+    "aliases": [
+      "Georgia",
+      "GE",
+      "Sakartvelo"
+    ],
+    "latlng": [
+      42,
+      43.5
+    ],
+    "landBorders": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "276",
+    "cca3": "DEU",
+    "name": "Germany",
+    "aliases": [
+      "Germany",
+      "Federal Republic of Germany",
+      "DE",
+      "Bundesrepublik Deutschland"
+    ],
+    "latlng": [
+      51,
+      9
+    ],
+    "landBorders": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "288",
+    "cca3": "GHA",
+    "name": "Ghana",
+    "aliases": [
+      "Ghana",
+      "Republic of Ghana",
+      "GH"
+    ],
+    "latlng": [
+      8,
+      -2
+    ],
+    "landBorders": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "300",
+    "cca3": "GRC",
+    "name": "Greece",
+    "aliases": [
+      "Greece",
+      "Hellenic Republic",
+      "GR",
+      "Elláda",
+      "Ελληνική Δημοκρατία"
+    ],
+    "latlng": [
+      39,
+      22
+    ],
+    "landBorders": [
+      "ALB",
+      "BGR",
+      "TUR",
+      "MKD"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "308",
+    "cca3": "GRD",
+    "name": "Grenada",
+    "aliases": [
+      "Grenada",
+      "GD"
+    ],
+    "latlng": [
+      12.11666666,
+      -61.66666666
+    ],
+    "landBorders": [],
+    "specialJump": "VCT"
+  },
+  {
+    "id": "320",
+    "cca3": "GTM",
+    "name": "Guatemala",
+    "aliases": [
+      "Guatemala",
+      "Republic of Guatemala",
+      "GT"
+    ],
+    "latlng": [
+      15.5,
+      -90.25
+    ],
+    "landBorders": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "324",
+    "cca3": "GIN",
+    "name": "Guinea",
+    "aliases": [
+      "Guinea",
+      "Republic of Guinea",
+      "GN",
+      "République de Guinée"
+    ],
+    "latlng": [
+      11,
+      -10
+    ],
+    "landBorders": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "624",
+    "cca3": "GNB",
+    "name": "Guinea-Bissau",
+    "aliases": [
+      "Guinea-Bissau",
+      "Republic of Guinea-Bissau",
+      "GW",
+      "República da Guiné-Bissau"
+    ],
+    "latlng": [
+      12,
+      -15
+    ],
+    "landBorders": [
+      "GIN",
+      "SEN"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "328",
+    "cca3": "GUY",
+    "name": "Guyana",
+    "aliases": [
+      "Guyana",
+      "Co-operative Republic of Guyana",
+      "GY"
+    ],
+    "latlng": [
+      5,
+      -59
+    ],
+    "landBorders": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "332",
+    "cca3": "HTI",
+    "name": "Haiti",
+    "aliases": [
+      "Haiti",
+      "Republic of Haiti",
+      "HT",
+      "République d'Haïti",
+      "Repiblik Ayiti"
+    ],
+    "latlng": [
+      19,
+      -72.41666666
+    ],
+    "landBorders": [
+      "DOM"
+    ],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "340",
+    "cca3": "HND",
+    "name": "Honduras",
+    "aliases": [
+      "Honduras",
+      "Republic of Honduras",
+      "HN",
+      "República de Honduras"
+    ],
+    "latlng": [
+      15,
+      -86.5
+    ],
+    "landBorders": [
+      "GTM",
+      "SLV",
+      "NIC"
+    ],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "348",
+    "cca3": "HUN",
+    "name": "Hungary",
+    "aliases": [
+      "Hungary",
+      "HU"
+    ],
+    "latlng": [
+      47,
+      20
+    ],
+    "landBorders": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "352",
+    "cca3": "ISL",
+    "name": "Iceland",
+    "aliases": [
+      "Iceland",
+      "IS",
+      "Island",
+      "Republic of Iceland",
+      "Lýðveldið Ísland"
+    ],
+    "latlng": [
+      65,
+      -18
+    ],
+    "landBorders": [],
+    "specialJump": "NOR"
+  },
+  {
+    "id": "356",
+    "cca3": "IND",
+    "name": "India",
+    "aliases": [
+      "India",
+      "Republic of India",
+      "IN",
+      "Bhārat",
+      "Bharat Ganrajya",
+      "இந்தியா"
+    ],
+    "latlng": [
+      20,
+      77
+    ],
+    "landBorders": [
+      "BGD",
+      "BTN",
+      "MMR",
+      "CHN",
+      "NPL",
+      "PAK"
+    ],
+    "specialJump": "MDV"
+  },
+  {
+    "id": "360",
+    "cca3": "IDN",
+    "name": "Indonesia",
+    "aliases": [
+      "Indonesia",
+      "Republic of Indonesia",
+      "ID",
+      "Republik Indonesia"
+    ],
+    "latlng": [
+      -5,
+      120
+    ],
+    "landBorders": [
+      "TLS",
+      "MYS",
+      "PNG"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "364",
+    "cca3": "IRN",
+    "name": "Iran",
+    "aliases": [
+      "Iran",
+      "Islamic Republic of Iran",
+      "IR",
+      "Iran, Islamic Republic of",
+      "Jomhuri-ye Eslāmi-ye Irān"
+    ],
+    "latlng": [
+      32,
+      53
+    ],
+    "landBorders": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TUR",
+      "TKM"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "368",
+    "cca3": "IRQ",
+    "name": "Iraq",
+    "aliases": [
+      "Iraq",
+      "Republic of Iraq",
+      "IQ",
+      "Jumhūriyyat al-‘Irāq"
+    ],
+    "latlng": [
+      33,
+      44
+    ],
+    "landBorders": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "372",
+    "cca3": "IRL",
+    "name": "Ireland",
+    "aliases": [
+      "Ireland",
+      "Republic of Ireland",
+      "IE",
+      "Éire",
+      "Poblacht na hÉireann"
+    ],
+    "latlng": [
+      53,
+      -8
+    ],
+    "landBorders": [
+      "GBR"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "376",
+    "cca3": "ISR",
+    "name": "Israel",
+    "aliases": [
+      "Israel",
+      "State of Israel",
+      "IL",
+      "Medīnat Yisrā'el"
+    ],
+    "latlng": [
+      31.47,
+      35.13
+    ],
+    "landBorders": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "SYR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "380",
+    "cca3": "ITA",
+    "name": "Italy",
+    "aliases": [
+      "Italy",
+      "Italian Republic",
+      "IT",
+      "Repubblica italiana"
+    ],
+    "latlng": [
+      42.83333333,
+      12.83333333
+    ],
+    "landBorders": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "384",
+    "cca3": "CIV",
+    "name": "Ivory Coast",
+    "aliases": [
+      "Ivory Coast",
+      "Republic of Côte d'Ivoire",
+      "CI",
+      "Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "République de Côte d'Ivoire"
+    ],
+    "latlng": [
+      8,
+      -5
+    ],
+    "landBorders": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "388",
+    "cca3": "JAM",
+    "name": "Jamaica",
+    "aliases": [
+      "Jamaica",
+      "JM"
+    ],
+    "latlng": [
+      18.25,
+      -77.5
+    ],
+    "landBorders": [],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "392",
+    "cca3": "JPN",
+    "name": "Japan",
+    "aliases": [
+      "Japan",
+      "JP",
+      "Nippon",
+      "Nihon"
+    ],
+    "latlng": [
+      36,
+      138
+    ],
+    "landBorders": [],
+    "specialJump": "KOR"
+  },
+  {
+    "id": "400",
+    "cca3": "JOR",
+    "name": "Jordan",
+    "aliases": [
+      "Jordan",
+      "Hashemite Kingdom of Jordan",
+      "JO",
+      "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+    ],
+    "latlng": [
+      31,
+      36
+    ],
+    "landBorders": [
+      "IRQ",
+      "ISR",
+      "SAU",
+      "SYR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "398",
+    "cca3": "KAZ",
+    "name": "Kazakhstan",
+    "aliases": [
+      "Kazakhstan",
+      "Republic of Kazakhstan",
+      "KZ",
+      "Qazaqstan",
+      "Казахстан",
+      "Қазақстан Республикасы",
+      "Qazaqstan Respublïkası",
+      "Республика Казахстан",
+      "Respublika Kazakhstan"
+    ],
+    "latlng": [
+      48,
+      68
+    ],
+    "landBorders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "404",
+    "cca3": "KEN",
+    "name": "Kenya",
+    "aliases": [
+      "Kenya",
+      "Republic of Kenya",
+      "KE",
+      "Jamhuri ya Kenya"
+    ],
+    "latlng": [
+      1,
+      38
+    ],
+    "landBorders": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "296",
+    "cca3": "KIR",
+    "name": "Kiribati",
+    "aliases": [
+      "Kiribati",
+      "Independent and Sovereign Republic of Kiribati",
+      "KI",
+      "Republic of Kiribati",
+      "Ribaberiki Kiribati"
+    ],
+    "latlng": [
+      1.41666666,
+      173
+    ],
+    "landBorders": [],
+    "specialJump": "NRU"
+  },
+  {
+    "id": "414",
+    "cca3": "KWT",
+    "name": "Kuwait",
+    "aliases": [
+      "Kuwait",
+      "State of Kuwait",
+      "KW",
+      "Dawlat al-Kuwait"
+    ],
+    "latlng": [
+      29.5,
+      45.75
+    ],
+    "landBorders": [
+      "IRQ",
+      "SAU"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "417",
+    "cca3": "KGZ",
+    "name": "Kyrgyzstan",
+    "aliases": [
+      "Kyrgyzstan",
+      "Kyrgyz Republic",
+      "KG",
+      "Киргизия",
+      "Кыргыз Республикасы",
+      "Kyrgyz Respublikasy"
+    ],
+    "latlng": [
+      41,
+      75
+    ],
+    "landBorders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "418",
+    "cca3": "LAO",
+    "name": "Laos",
+    "aliases": [
+      "Laos",
+      "Lao People's Democratic Republic",
+      "LA",
+      "Lao",
+      "Sathalanalat Paxathipatai Paxaxon Lao"
+    ],
+    "latlng": [
+      18,
+      105
+    ],
+    "landBorders": [
+      "MMR",
+      "KHM",
+      "CHN",
+      "THA",
+      "VNM"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "428",
+    "cca3": "LVA",
+    "name": "Latvia",
+    "aliases": [
+      "Latvia",
+      "Republic of Latvia",
+      "LV",
+      "Latvijas Republika"
+    ],
+    "latlng": [
+      57,
+      25
+    ],
+    "landBorders": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "422",
+    "cca3": "LBN",
+    "name": "Lebanon",
+    "aliases": [
+      "Lebanon",
+      "Lebanese Republic",
+      "LB",
+      "Al-Jumhūrīyah Al-Libnānīyah"
+    ],
+    "latlng": [
+      33.83333333,
+      35.83333333
+    ],
+    "landBorders": [
+      "ISR",
+      "SYR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "426",
+    "cca3": "LSO",
+    "name": "Lesotho",
+    "aliases": [
+      "Lesotho",
+      "Kingdom of Lesotho",
+      "LS",
+      "Muso oa Lesotho"
+    ],
+    "latlng": [
+      -29.5,
+      28.5
+    ],
+    "landBorders": [
+      "ZAF"
+    ],
+    "specialJump": "MDG"
+  },
+  {
+    "id": "430",
+    "cca3": "LBR",
+    "name": "Liberia",
+    "aliases": [
+      "Liberia",
+      "Republic of Liberia",
+      "LR"
+    ],
+    "latlng": [
+      6.5,
+      -9.5
+    ],
+    "landBorders": [
+      "GIN",
+      "CIV",
+      "SLE"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "434",
+    "cca3": "LBY",
+    "name": "Libya",
+    "aliases": [
+      "Libya",
+      "State of Libya",
+      "LY",
+      "Dawlat Libya"
+    ],
+    "latlng": [
+      25,
+      17
+    ],
+    "landBorders": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "438",
+    "cca3": "LIE",
+    "name": "Liechtenstein",
+    "aliases": [
+      "Liechtenstein",
+      "Principality of Liechtenstein",
+      "LI",
+      "Fürstentum Liechtenstein"
+    ],
+    "latlng": [
+      47.26666666,
+      9.53333333
+    ],
+    "landBorders": [
+      "AUT",
+      "CHE"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "440",
+    "cca3": "LTU",
+    "name": "Lithuania",
+    "aliases": [
+      "Lithuania",
+      "Republic of Lithuania",
+      "LT",
+      "Lietuvos Respublika"
+    ],
+    "latlng": [
+      56,
+      24
+    ],
+    "landBorders": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "442",
+    "cca3": "LUX",
+    "name": "Luxembourg",
+    "aliases": [
+      "Luxembourg",
+      "Grand Duchy of Luxembourg",
+      "LU",
+      "Grand-Duché de Luxembourg",
+      "Großherzogtum Luxemburg",
+      "Groussherzogtum Lëtzebuerg"
+    ],
+    "latlng": [
+      49.75,
+      6.16666666
+    ],
+    "landBorders": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "450",
+    "cca3": "MDG",
+    "name": "Madagascar",
+    "aliases": [
+      "Madagascar",
+      "Republic of Madagascar",
+      "MG",
+      "Repoblikan'i Madagasikara",
+      "République de Madagascar"
+    ],
+    "latlng": [
+      -20,
+      47
+    ],
+    "landBorders": [],
+    "specialJump": "COM"
+  },
+  {
+    "id": "454",
+    "cca3": "MWI",
+    "name": "Malawi",
+    "aliases": [
+      "Malawi",
+      "Republic of Malawi",
+      "MW"
+    ],
+    "latlng": [
+      -13.5,
+      34
+    ],
+    "landBorders": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "458",
+    "cca3": "MYS",
+    "name": "Malaysia",
+    "aliases": [
+      "Malaysia",
+      "MY"
+    ],
+    "latlng": [
+      2.5,
+      112.5
+    ],
+    "landBorders": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "462",
+    "cca3": "MDV",
+    "name": "Maldives",
+    "aliases": [
+      "Maldives",
+      "Republic of the Maldives",
+      "MV",
+      "Maldive Islands",
+      "Dhivehi Raajjeyge Jumhooriyya"
+    ],
+    "latlng": [
+      3.25,
+      73
+    ],
+    "landBorders": [],
+    "specialJump": "LKA"
+  },
+  {
+    "id": "466",
+    "cca3": "MLI",
+    "name": "Mali",
+    "aliases": [
+      "Mali",
+      "Republic of Mali",
+      "ML",
+      "République du Mali"
+    ],
+    "latlng": [
+      17,
+      -4
+    ],
+    "landBorders": [
+      "DZA",
+      "BFA",
+      "GIN",
+      "CIV",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "470",
+    "cca3": "MLT",
+    "name": "Malta",
+    "aliases": [
+      "Malta",
+      "Republic of Malta",
+      "MT",
+      "Repubblika ta' Malta"
+    ],
+    "latlng": [
+      35.83333333,
+      14.58333333
+    ],
+    "landBorders": [],
+    "specialJump": "TUN"
+  },
+  {
+    "id": "584",
+    "cca3": "MHL",
+    "name": "Marshall Islands",
+    "aliases": [
+      "Marshall Islands",
+      "Republic of the Marshall Islands",
+      "MH",
+      "Aolepān Aorōkin M̧ajeļ"
+    ],
+    "latlng": [
+      9,
+      168
+    ],
+    "landBorders": [],
+    "specialJump": "KIR"
+  },
+  {
+    "id": "478",
+    "cca3": "MRT",
+    "name": "Mauritania",
+    "aliases": [
+      "Mauritania",
+      "Islamic Republic of Mauritania",
+      "MR",
+      "al-Jumhūriyyah al-ʾIslāmiyyah al-Mūrītāniyyah"
+    ],
+    "latlng": [
+      20,
+      -12
+    ],
+    "landBorders": [
+      "DZA",
+      "MLI",
+      "SEN"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "480",
+    "cca3": "MUS",
+    "name": "Mauritius",
+    "aliases": [
+      "Mauritius",
+      "Republic of Mauritius",
+      "MU",
+      "République de Maurice"
+    ],
+    "latlng": [
+      -20.28333333,
+      57.55
+    ],
+    "landBorders": [],
+    "specialJump": "MDG"
+  },
+  {
+    "id": "484",
+    "cca3": "MEX",
+    "name": "Mexico",
+    "aliases": [
+      "Mexico",
+      "United Mexican States",
+      "MX",
+      "Mexicanos",
+      "Estados Unidos Mexicanos"
+    ],
+    "latlng": [
+      23,
+      -102
+    ],
+    "landBorders": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "583",
+    "cca3": "FSM",
+    "name": "Micronesia",
+    "aliases": [
+      "Micronesia",
+      "Federated States of Micronesia",
+      "FM",
+      "Micronesia, Federated States of"
+    ],
+    "latlng": [
+      6.91666666,
+      158.25
+    ],
+    "landBorders": [],
+    "specialJump": "MHL"
+  },
+  {
+    "id": "498",
+    "cca3": "MDA",
+    "name": "Moldova",
+    "aliases": [
+      "Moldova",
+      "Republic of Moldova",
+      "MD",
+      "Moldova, Republic of",
+      "Republica Moldova"
+    ],
+    "latlng": [
+      47,
+      29
+    ],
+    "landBorders": [
+      "ROU",
+      "UKR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "492",
+    "cca3": "MCO",
+    "name": "Monaco",
+    "aliases": [
+      "Monaco",
+      "Principality of Monaco",
+      "MC",
+      "Principauté de Monaco"
+    ],
+    "latlng": [
+      43.73333333,
+      7.4
+    ],
+    "landBorders": [
+      "FRA"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "496",
+    "cca3": "MNG",
+    "name": "Mongolia",
+    "aliases": [
+      "Mongolia",
+      "MN"
+    ],
+    "latlng": [
+      46,
+      105
+    ],
+    "landBorders": [
+      "CHN",
+      "RUS"
+    ],
+    "specialJump": "JPN"
+  },
+  {
+    "id": "499",
+    "cca3": "MNE",
+    "name": "Montenegro",
+    "aliases": [
+      "Montenegro",
+      "ME",
+      "Crna Gora"
+    ],
+    "latlng": [
+      42.5,
+      19.3
+    ],
+    "landBorders": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "SRB"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "504",
+    "cca3": "MAR",
+    "name": "Morocco",
+    "aliases": [
+      "Morocco",
+      "Kingdom of Morocco",
+      "MA",
+      "Al-Mamlakah al-Maġribiyah"
+    ],
+    "latlng": [
+      32,
+      -5
+    ],
+    "landBorders": [
+      "DZA",
+      "ESP"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "508",
+    "cca3": "MOZ",
+    "name": "Mozambique",
+    "aliases": [
+      "Mozambique",
+      "Republic of Mozambique",
+      "MZ",
+      "República de Moçambique"
+    ],
+    "latlng": [
+      -18.25,
+      35
+    ],
+    "landBorders": [
+      "MWI",
+      "ZAF",
+      "SWZ",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "104",
+    "cca3": "MMR",
+    "name": "Myanmar",
+    "aliases": [
+      "Myanmar",
+      "Republic of the Union of Myanmar",
+      "MM",
+      "Burma",
+      "Pyidaunzu Thanmăda Myăma Nainngandaw"
+    ],
+    "latlng": [
+      22,
+      98
+    ],
+    "landBorders": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "516",
+    "cca3": "NAM",
+    "name": "Namibia",
+    "aliases": [
+      "Namibia",
+      "Republic of Namibia",
+      "NA",
+      "Namibië"
+    ],
+    "latlng": [
+      -22,
+      17
+    ],
+    "landBorders": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "520",
+    "cca3": "NRU",
+    "name": "Nauru",
+    "aliases": [
+      "Nauru",
+      "Republic of Nauru",
+      "NR",
+      "Naoero",
+      "Pleasant Island",
+      "Ripublik Naoero"
+    ],
+    "latlng": [
+      -0.53333333,
+      166.91666666
+    ],
+    "landBorders": [],
+    "specialJump": "KIR"
+  },
+  {
+    "id": "524",
+    "cca3": "NPL",
+    "name": "Nepal",
+    "aliases": [
+      "Nepal",
+      "Federal Democratic Republic of Nepal",
+      "NP",
+      "Loktāntrik Ganatantra Nepāl"
+    ],
+    "latlng": [
+      28,
+      84
+    ],
+    "landBorders": [
+      "CHN",
+      "IND"
+    ],
+    "specialJump": "MDV"
+  },
+  {
+    "id": "528",
+    "cca3": "NLD",
+    "name": "Netherlands",
+    "aliases": [
+      "Netherlands",
+      "Kingdom of the Netherlands",
+      "NL",
+      "Holland",
+      "Nederland",
+      "The Netherlands"
+    ],
+    "latlng": [
+      52.5,
+      5.75
+    ],
+    "landBorders": [
+      "BEL",
+      "DEU"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "554",
+    "cca3": "NZL",
+    "name": "New Zealand",
+    "aliases": [
+      "New Zealand",
+      "NZ",
+      "Aotearoa"
+    ],
+    "latlng": [
+      -41,
+      174
+    ],
+    "landBorders": [],
+    "specialJump": "TON"
+  },
+  {
+    "id": "558",
+    "cca3": "NIC",
+    "name": "Nicaragua",
+    "aliases": [
+      "Nicaragua",
+      "Republic of Nicaragua",
+      "NI",
+      "República de Nicaragua"
+    ],
+    "latlng": [
+      13,
+      -85
+    ],
+    "landBorders": [
+      "CRI",
+      "HND"
+    ],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "562",
+    "cca3": "NER",
+    "name": "Niger",
+    "aliases": [
+      "Niger",
+      "Republic of Niger",
+      "NE",
+      "Nijar"
+    ],
+    "latlng": [
+      16,
+      8
+    ],
+    "landBorders": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "566",
+    "cca3": "NGA",
+    "name": "Nigeria",
+    "aliases": [
+      "Nigeria",
+      "Federal Republic of Nigeria",
+      "NG",
+      "Nijeriya",
+      "Naíjíríà"
+    ],
+    "latlng": [
+      10,
+      8
+    ],
+    "landBorders": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "408",
+    "cca3": "PRK",
+    "name": "North Korea",
+    "aliases": [
+      "North Korea",
+      "Democratic People's Republic of Korea",
+      "KP",
+      "DPRK",
+      "조선민주주의인민공화국",
+      "Chosŏn Minjujuŭi Inmin Konghwaguk",
+      "Korea, Democratic People's Republic of",
+      "북한",
+      "북조선"
+    ],
+    "latlng": [
+      40,
+      127
+    ],
+    "landBorders": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "specialJump": "JPN"
+  },
+  {
+    "id": "807",
+    "cca3": "MKD",
+    "name": "North Macedonia",
+    "aliases": [
+      "North Macedonia",
+      "Republic of North Macedonia",
+      "MK",
+      "The former Yugoslav Republic of Macedonia",
+      "Macedonia, The Former Yugoslav Republic of",
+      "Република Северна Македонија",
+      "Macedonia"
+    ],
+    "latlng": [
+      41.83333333,
+      22
+    ],
+    "landBorders": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "SRB"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "578",
+    "cca3": "NOR",
+    "name": "Norway",
+    "aliases": [
+      "Norway",
+      "Kingdom of Norway",
+      "NO",
+      "Norge",
+      "Noreg",
+      "Kongeriket Norge",
+      "Kongeriket Noreg"
+    ],
+    "latlng": [
+      62,
+      10
+    ],
+    "landBorders": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "512",
+    "cca3": "OMN",
+    "name": "Oman",
+    "aliases": [
+      "Oman",
+      "Sultanate of Oman",
+      "OM",
+      "Salṭanat ʻUmān"
+    ],
+    "latlng": [
+      21,
+      57
+    ],
+    "landBorders": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "586",
+    "cca3": "PAK",
+    "name": "Pakistan",
+    "aliases": [
+      "Pakistan",
+      "Islamic Republic of Pakistan",
+      "PK",
+      "Pākistān",
+      "Islāmī Jumhūriya'eh Pākistān"
+    ],
+    "latlng": [
+      30,
+      70
+    ],
+    "landBorders": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "585",
+    "cca3": "PLW",
+    "name": "Palau",
+    "aliases": [
+      "Palau",
+      "Republic of Palau",
+      "PW",
+      "Beluu er a Belau"
+    ],
+    "latlng": [
+      7.5,
+      134.5
+    ],
+    "landBorders": [],
+    "specialJump": "PHL"
+  },
+  {
+    "id": "591",
+    "cca3": "PAN",
+    "name": "Panama",
+    "aliases": [
+      "Panama",
+      "Republic of Panama",
+      "PA",
+      "República de Panamá"
+    ],
+    "latlng": [
+      9,
+      -80
+    ],
+    "landBorders": [
+      "COL",
+      "CRI"
+    ],
+    "specialJump": "JAM"
+  },
+  {
+    "id": "598",
+    "cca3": "PNG",
+    "name": "Papua New Guinea",
+    "aliases": [
+      "Papua New Guinea",
+      "PNG",
+      "Independent State of Papua New Guinea",
+      "PG",
+      "Independen Stet bilong Papua Niugini"
+    ],
+    "latlng": [
+      -6,
+      147
+    ],
+    "landBorders": [
+      "IDN"
+    ],
+    "specialJump": "SLB"
+  },
+  {
+    "id": "600",
+    "cca3": "PRY",
+    "name": "Paraguay",
+    "aliases": [
+      "Paraguay",
+      "Republic of Paraguay",
+      "PY",
+      "República del Paraguay",
+      "Tetã Paraguái"
+    ],
+    "latlng": [
+      -23,
+      -58
+    ],
+    "landBorders": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "604",
+    "cca3": "PER",
+    "name": "Peru",
+    "aliases": [
+      "Peru",
+      "Republic of Peru",
+      "PE",
+      "República del Perú"
+    ],
+    "latlng": [
+      -10,
+      -76
+    ],
+    "landBorders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "608",
+    "cca3": "PHL",
+    "name": "Philippines",
+    "aliases": [
+      "Philippines",
+      "Republic of the Philippines",
+      "PH",
+      "Repúblika ng Pilipinas"
+    ],
+    "latlng": [
+      13,
+      122
+    ],
+    "landBorders": [],
+    "specialJump": "BRN"
+  },
+  {
+    "id": "616",
+    "cca3": "POL",
+    "name": "Poland",
+    "aliases": [
+      "Poland",
+      "Republic of Poland",
+      "PL",
+      "Rzeczpospolita Polska"
+    ],
+    "latlng": [
+      52,
+      20
+    ],
+    "landBorders": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "620",
+    "cca3": "PRT",
+    "name": "Portugal",
+    "aliases": [
+      "Portugal",
+      "Portuguese Republic",
+      "PT",
+      "Portuguesa",
+      "República Portuguesa"
+    ],
+    "latlng": [
+      39.5,
+      -8
+    ],
+    "landBorders": [
+      "ESP"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "634",
+    "cca3": "QAT",
+    "name": "Qatar",
+    "aliases": [
+      "Qatar",
+      "State of Qatar",
+      "QA",
+      "Dawlat Qaṭar"
+    ],
+    "latlng": [
+      25.5,
+      51.25
+    ],
+    "landBorders": [
+      "SAU"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "178",
+    "cca3": "COG",
+    "name": "Republic of the Congo",
+    "aliases": [
+      "Republic of the Congo",
+      "CG",
+      "Congo",
+      "Congo-Brazzaville"
+    ],
+    "latlng": [
+      -1,
+      15
+    ],
+    "landBorders": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "642",
+    "cca3": "ROU",
+    "name": "Romania",
+    "aliases": [
+      "Romania",
+      "RO",
+      "Rumania",
+      "Roumania",
+      "România"
+    ],
+    "latlng": [
+      46,
+      25
+    ],
+    "landBorders": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "643",
+    "cca3": "RUS",
+    "name": "Russia",
+    "aliases": [
+      "Russia",
+      "Russian Federation",
+      "RU",
+      "Российская Федерация"
+    ],
+    "latlng": [
+      60,
+      100
+    ],
+    "landBorders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "PRK",
+      "LVA",
+      "LTU",
+      "MNG",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "specialJump": "JPN"
+  },
+  {
+    "id": "646",
+    "cca3": "RWA",
+    "name": "Rwanda",
+    "aliases": [
+      "Rwanda",
+      "Republic of Rwanda",
+      "RW",
+      "Repubulika y'u Rwanda",
+      "République du Rwanda"
+    ],
+    "latlng": [
+      -2,
+      30
+    ],
+    "landBorders": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "659",
+    "cca3": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "aliases": [
+      "Saint Kitts and Nevis",
+      "Federation of Saint Christopher and Nevis",
+      "KN"
+    ],
+    "latlng": [
+      17.33333333,
+      -62.75
+    ],
+    "landBorders": [],
+    "specialJump": "ATG"
+  },
+  {
+    "id": "662",
+    "cca3": "LCA",
+    "name": "Saint Lucia",
+    "aliases": [
+      "Saint Lucia",
+      "LC"
+    ],
+    "latlng": [
+      13.88333333,
+      -60.96666666
+    ],
+    "landBorders": [],
+    "specialJump": "VCT"
+  },
+  {
+    "id": "670",
+    "cca3": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "aliases": [
+      "Saint Vincent and the Grenadines",
+      "VC"
+    ],
+    "latlng": [
+      13.25,
+      -61.2
+    ],
+    "landBorders": [],
+    "specialJump": "LCA"
+  },
+  {
+    "id": "882",
+    "cca3": "WSM",
+    "name": "Samoa",
+    "aliases": [
+      "Samoa",
+      "Independent State of Samoa",
+      "WS",
+      "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+    ],
+    "latlng": [
+      -13.58333333,
+      -172.33333333
+    ],
+    "landBorders": [],
+    "specialJump": "TON"
+  },
+  {
+    "id": "674",
+    "cca3": "SMR",
+    "name": "San Marino",
+    "aliases": [
+      "San Marino",
+      "Most Serene Republic of San Marino",
+      "SM",
+      "Republic of San Marino",
+      "Repubblica di San Marino"
+    ],
+    "latlng": [
+      43.76666666,
+      12.41666666
+    ],
+    "landBorders": [
+      "ITA"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "678",
+    "cca3": "STP",
+    "name": "São Tomé and Príncipe",
+    "aliases": [
+      "São Tomé and Príncipe",
+      "Democratic Republic of São Tomé and Príncipe",
+      "ST",
+      "Sao Tome and Principe",
+      "República Democrática de São Tomé e Príncipe"
+    ],
+    "latlng": [
+      1,
+      7
+    ],
+    "landBorders": [],
+    "specialJump": "GNQ"
+  },
+  {
+    "id": "682",
+    "cca3": "SAU",
+    "name": "Saudi Arabia",
+    "aliases": [
+      "Saudi Arabia",
+      "Kingdom of Saudi Arabia",
+      "Saudi",
+      "SA",
+      "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+    ],
+    "latlng": [
+      25,
+      45
+    ],
+    "landBorders": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "686",
+    "cca3": "SEN",
+    "name": "Senegal",
+    "aliases": [
+      "Senegal",
+      "Republic of Senegal",
+      "SN",
+      "République du Sénégal"
+    ],
+    "latlng": [
+      14,
+      -14
+    ],
+    "landBorders": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "688",
+    "cca3": "SRB",
+    "name": "Serbia",
+    "aliases": [
+      "Serbia",
+      "Republic of Serbia",
+      "RS",
+      "Srbija",
+      "Republika Srbija",
+      "Србија",
+      "Република Србија"
+    ],
+    "latlng": [
+      44,
+      21
+    ],
+    "landBorders": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "690",
+    "cca3": "SYC",
+    "name": "Seychelles",
+    "aliases": [
+      "Seychelles",
+      "Republic of Seychelles",
+      "SC",
+      "Repiblik Sesel",
+      "République des Seychelles"
+    ],
+    "latlng": [
+      -4.58333333,
+      55.66666666
+    ],
+    "landBorders": [],
+    "specialJump": "COM"
+  },
+  {
+    "id": "694",
+    "cca3": "SLE",
+    "name": "Sierra Leone",
+    "aliases": [
+      "Sierra Leone",
+      "Republic of Sierra Leone",
+      "SL"
+    ],
+    "latlng": [
+      8.5,
+      -11.5
+    ],
+    "landBorders": [
+      "GIN",
+      "LBR"
+    ],
+    "specialJump": "CPV"
+  },
+  {
+    "id": "702",
+    "cca3": "SGP",
+    "name": "Singapore",
+    "aliases": [
+      "Singapore",
+      "Republic of Singapore",
+      "SG",
+      "Singapura",
+      "Republik Singapura",
+      "新加坡共和国"
+    ],
+    "latlng": [
+      1.36666666,
+      103.8
+    ],
+    "landBorders": [],
+    "specialJump": "MYS"
+  },
+  {
+    "id": "703",
+    "cca3": "SVK",
+    "name": "Slovakia",
+    "aliases": [
+      "Slovakia",
+      "Slovak Republic",
+      "SK",
+      "Slovenská republika"
+    ],
+    "latlng": [
+      48.66666666,
+      19.5
+    ],
+    "landBorders": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "705",
+    "cca3": "SVN",
+    "name": "Slovenia",
+    "aliases": [
+      "Slovenia",
+      "Republic of Slovenia",
+      "SI",
+      "Republika Slovenija"
+    ],
+    "latlng": [
+      46.11666666,
+      14.81666666
+    ],
+    "landBorders": [
+      "AUT",
+      "HRV",
+      "ITA",
+      "HUN"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "090",
+    "cca3": "SLB",
+    "name": "Solomon Islands",
+    "aliases": [
+      "Solomon Islands",
+      "SB"
+    ],
+    "latlng": [
+      -8,
+      159
+    ],
+    "landBorders": [],
+    "specialJump": "NRU"
+  },
+  {
+    "id": "706",
+    "cca3": "SOM",
+    "name": "Somalia",
+    "aliases": [
+      "Somalia",
+      "Federal Republic of Somalia",
+      "SO",
+      "aṣ-Ṣūmāl",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+    ],
+    "latlng": [
+      10,
+      49
+    ],
+    "landBorders": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "specialJump": "SYC"
+  },
+  {
+    "id": "710",
+    "cca3": "ZAF",
+    "name": "South Africa",
+    "aliases": [
+      "South Africa",
+      "Republic of South Africa",
+      "ZA",
+      "RSA",
+      "Suid-Afrika"
+    ],
+    "latlng": [
+      -29,
+      24
+    ],
+    "landBorders": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "specialJump": "MDG"
+  },
+  {
+    "id": "410",
+    "cca3": "KOR",
+    "name": "South Korea",
+    "aliases": [
+      "South Korea",
+      "Republic of Korea",
+      "KR",
+      "Korea, Republic of",
+      "남한",
+      "남조선"
+    ],
+    "latlng": [
+      37,
+      127.5
+    ],
+    "landBorders": [
+      "PRK"
+    ],
+    "specialJump": "JPN"
+  },
+  {
+    "id": "728",
+    "cca3": "SSD",
+    "name": "South Sudan",
+    "aliases": [
+      "South Sudan",
+      "Republic of South Sudan",
+      "SS"
+    ],
+    "latlng": [
+      7,
+      30
+    ],
+    "landBorders": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "724",
+    "cca3": "ESP",
+    "name": "Spain",
+    "aliases": [
+      "Spain",
+      "Kingdom of Spain",
+      "ES",
+      "Reino de España"
+    ],
+    "latlng": [
+      40,
+      -4
+    ],
+    "landBorders": [
+      "AND",
+      "FRA",
+      "PRT",
+      "MAR"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "144",
+    "cca3": "LKA",
+    "name": "Sri Lanka",
+    "aliases": [
+      "Sri Lanka",
+      "Democratic Socialist Republic of Sri Lanka",
+      "LK",
+      "ilaṅkai"
+    ],
+    "latlng": [
+      7,
+      81
+    ],
+    "landBorders": [
+      "IND"
+    ],
+    "specialJump": "MDV"
+  },
+  {
+    "id": "729",
+    "cca3": "SDN",
+    "name": "Sudan",
+    "aliases": [
+      "Sudan",
+      "Republic of the Sudan",
+      "SD",
+      "Jumhūrīyat as-Sūdān"
+    ],
+    "latlng": [
+      15,
+      30
+    ],
+    "landBorders": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "740",
+    "cca3": "SUR",
+    "name": "Suriname",
+    "aliases": [
+      "Suriname",
+      "Republic of Suriname",
+      "SR",
+      "Sarnam",
+      "Sranangron",
+      "Republiek Suriname"
+    ],
+    "latlng": [
+      4,
+      -56
+    ],
+    "landBorders": [
+      "BRA",
+      "GUY"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "752",
+    "cca3": "SWE",
+    "name": "Sweden",
+    "aliases": [
+      "Sweden",
+      "Kingdom of Sweden",
+      "SE",
+      "Konungariket Sverige"
+    ],
+    "latlng": [
+      62,
+      15
+    ],
+    "landBorders": [
+      "FIN",
+      "NOR"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "756",
+    "cca3": "CHE",
+    "name": "Switzerland",
+    "aliases": [
+      "Switzerland",
+      "Swiss Confederation",
+      "CH",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Svizra"
+    ],
+    "latlng": [
+      47,
+      8
+    ],
+    "landBorders": [
+      "AUT",
+      "FRA",
+      "ITA",
+      "LIE",
+      "DEU"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "760",
+    "cca3": "SYR",
+    "name": "Syria",
+    "aliases": [
+      "Syria",
+      "Syrian Arab Republic",
+      "SY",
+      "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+    ],
+    "latlng": [
+      35,
+      38
+    ],
+    "landBorders": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "762",
+    "cca3": "TJK",
+    "name": "Tajikistan",
+    "aliases": [
+      "Tajikistan",
+      "Republic of Tajikistan",
+      "TJ",
+      "Toçikiston",
+      "Ҷумҳурии Тоҷикистон",
+      "Çumhuriyi Toçikiston"
+    ],
+    "latlng": [
+      39,
+      71
+    ],
+    "landBorders": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "834",
+    "cca3": "TZA",
+    "name": "Tanzania",
+    "aliases": [
+      "Tanzania",
+      "United Republic of Tanzania",
+      "TZ",
+      "Tanzania, United Republic of",
+      "Jamhuri ya Muungano wa Tanzania"
+    ],
+    "latlng": [
+      -6,
+      35
+    ],
+    "landBorders": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "764",
+    "cca3": "THA",
+    "name": "Thailand",
+    "aliases": [
+      "Thailand",
+      "Kingdom of Thailand",
+      "TH",
+      "Prathet",
+      "Thai",
+      "ราชอาณาจักรไทย",
+      "Ratcha Anachak Thai"
+    ],
+    "latlng": [
+      15,
+      100
+    ],
+    "landBorders": [
+      "MMR",
+      "KHM",
+      "LAO",
+      "MYS"
+    ],
+    "specialJump": "SGP"
+  },
+  {
+    "id": "626",
+    "cca3": "TLS",
+    "name": "Timor-Leste",
+    "aliases": [
+      "Timor-Leste",
+      "Democratic Republic of Timor-Leste",
+      "TL",
+      "East Timor",
+      "Timor",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timór-Leste",
+      "Timór Lorosa'e",
+      "Timor Lorosae"
+    ],
+    "latlng": [
+      -8.83333333,
+      125.91666666
+    ],
+    "landBorders": [
+      "IDN"
+    ],
+    "specialJump": "PLW"
+  },
+  {
+    "id": "768",
+    "cca3": "TGO",
+    "name": "Togo",
+    "aliases": [
+      "Togo",
+      "Togolese Republic",
+      "TG",
+      "Togolese",
+      "République Togolaise"
+    ],
+    "latlng": [
+      8,
+      1.16666666
+    ],
+    "landBorders": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "specialJump": "STP"
+  },
+  {
+    "id": "776",
+    "cca3": "TON",
+    "name": "Tonga",
+    "aliases": [
+      "Tonga",
+      "Kingdom of Tonga",
+      "TO"
+    ],
+    "latlng": [
+      -20,
+      -175
+    ],
+    "landBorders": [],
+    "specialJump": "WSM"
+  },
+  {
+    "id": "780",
+    "cca3": "TTO",
+    "name": "Trinidad and Tobago",
+    "aliases": [
+      "Trinidad and Tobago",
+      "Republic of Trinidad and Tobago",
+      "TT"
+    ],
+    "latlng": [
+      11,
+      -61
+    ],
+    "landBorders": [],
+    "specialJump": "GRD"
+  },
+  {
+    "id": "788",
+    "cca3": "TUN",
+    "name": "Tunisia",
+    "aliases": [
+      "Tunisia",
+      "Tunisian Republic",
+      "TN",
+      "Republic of Tunisia",
+      "al-Jumhūriyyah at-Tūnisiyyah"
+    ],
+    "latlng": [
+      34,
+      9
+    ],
+    "landBorders": [
+      "DZA",
+      "LBY"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "792",
+    "cca3": "TUR",
+    "name": "Türkiye",
+    "aliases": [
+      "Türkiye",
+      "Republic of Türkiye",
+      "TR",
+      "Turkiye",
+      "Turkey",
+      "Republic of Turkey",
+      "Türkiye Cumhuriyeti"
+    ],
+    "latlng": [
+      39,
+      35
+    ],
+    "landBorders": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "795",
+    "cca3": "TKM",
+    "name": "Turkmenistan",
+    "aliases": [
+      "Turkmenistan",
+      "TM"
+    ],
+    "latlng": [
+      40,
+      60
+    ],
+    "landBorders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "798",
+    "cca3": "TUV",
+    "name": "Tuvalu",
+    "aliases": [
+      "Tuvalu",
+      "TV"
+    ],
+    "latlng": [
+      -8,
+      178
+    ],
+    "landBorders": [],
+    "specialJump": "FJI"
+  },
+  {
+    "id": "800",
+    "cca3": "UGA",
+    "name": "Uganda",
+    "aliases": [
+      "Uganda",
+      "Republic of Uganda",
+      "UG",
+      "Jamhuri ya Uganda"
+    ],
+    "latlng": [
+      1,
+      32
+    ],
+    "landBorders": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "804",
+    "cca3": "UKR",
+    "name": "Ukraine",
+    "aliases": [
+      "Ukraine",
+      "UA",
+      "Ukrayina"
+    ],
+    "latlng": [
+      49,
+      32
+    ],
+    "landBorders": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "specialJump": "CYP"
+  },
+  {
+    "id": "784",
+    "cca3": "ARE",
+    "name": "United Arab Emirates",
+    "aliases": [
+      "United Arab Emirates",
+      "AE",
+      "UAE",
+      "Emirates"
+    ],
+    "latlng": [
+      24,
+      54
+    ],
+    "landBorders": [
+      "OMN",
+      "SAU"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "826",
+    "cca3": "GBR",
+    "name": "United Kingdom",
+    "aliases": [
+      "United Kingdom",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "GB",
+      "UK",
+      "Great Britain",
+      "Britain"
+    ],
+    "latlng": [
+      54,
+      -2
+    ],
+    "landBorders": [
+      "IRL"
+    ],
+    "specialJump": "ISL"
+  },
+  {
+    "id": "840",
+    "cca3": "USA",
+    "name": "United States",
+    "aliases": [
+      "United States",
+      "United States of America",
+      "US",
+      "USA",
+      "America",
+      "U.S.",
+      "U.S.A."
+    ],
+    "latlng": [
+      38,
+      -97
+    ],
+    "landBorders": [
+      "CAN",
+      "MEX"
+    ],
+    "specialJump": "CUB"
+  },
+  {
+    "id": "858",
+    "cca3": "URY",
+    "name": "Uruguay",
+    "aliases": [
+      "Uruguay",
+      "Oriental Republic of Uruguay",
+      "UY",
+      "República Oriental del Uruguay"
+    ],
+    "latlng": [
+      -33,
+      -56
+    ],
+    "landBorders": [
+      "ARG",
+      "BRA"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "860",
+    "cca3": "UZB",
+    "name": "Uzbekistan",
+    "aliases": [
+      "Uzbekistan",
+      "Republic of Uzbekistan",
+      "UZ",
+      "O‘zbekiston Respublikasi",
+      "Ўзбекистон Республикаси"
+    ],
+    "latlng": [
+      41,
+      64
+    ],
+    "landBorders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "548",
+    "cca3": "VUT",
+    "name": "Vanuatu",
+    "aliases": [
+      "Vanuatu",
+      "Republic of Vanuatu",
+      "VU",
+      "Ripablik blong Vanuatu",
+      "République de Vanuatu"
+    ],
+    "latlng": [
+      -16,
+      167
+    ],
+    "landBorders": [],
+    "specialJump": "FJI"
+  },
+  {
+    "id": "336",
+    "cca3": "VAT",
+    "name": "Vatican City",
+    "aliases": [
+      "Vatican City",
+      "Vatican City State",
+      "VA",
+      "Holy See (Vatican City State)",
+      "Vatican",
+      "Stato della Città del Vaticano"
+    ],
+    "latlng": [
+      41.9,
+      12.45
+    ],
+    "landBorders": [
+      "ITA"
+    ],
+    "specialJump": "MLT"
+  },
+  {
+    "id": "862",
+    "cca3": "VEN",
+    "name": "Venezuela",
+    "aliases": [
+      "Venezuela",
+      "Bolivarian Republic of Venezuela",
+      "VE",
+      "Venezuela, Bolivarian Republic of",
+      "República Bolivariana de Venezuela"
+    ],
+    "latlng": [
+      8,
+      -66
+    ],
+    "landBorders": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "specialJump": "TTO"
+  },
+  {
+    "id": "704",
+    "cca3": "VNM",
+    "name": "Vietnam",
+    "aliases": [
+      "Vietnam",
+      "Socialist Republic of Vietnam",
+      "VN",
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+      "Viet Nam"
+    ],
+    "latlng": [
+      16.16666666,
+      107.83333333
+    ],
+    "landBorders": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ],
+    "specialJump": "PHL"
+  },
+  {
+    "id": "887",
+    "cca3": "YEM",
+    "name": "Yemen",
+    "aliases": [
+      "Yemen",
+      "Republic of Yemen",
+      "YE",
+      "Yemeni Republic",
+      "al-Jumhūriyyah al-Yamaniyyah"
+    ],
+    "latlng": [
+      15,
+      48
+    ],
+    "landBorders": [
+      "OMN",
+      "SAU"
+    ],
+    "specialJump": "BHR"
+  },
+  {
+    "id": "894",
+    "cca3": "ZMB",
+    "name": "Zambia",
+    "aliases": [
+      "Zambia",
+      "Republic of Zambia",
+      "ZM"
+    ],
+    "latlng": [
+      -15,
+      30
+    ],
+    "landBorders": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "specialJump": "COM"
+  },
+  {
+    "id": "716",
+    "cca3": "ZWE",
+    "name": "Zimbabwe",
+    "aliases": [
+      "Zimbabwe",
+      "Republic of Zimbabwe",
+      "ZW"
+    ],
+    "latlng": [
+      -20,
+      30
+    ],
+    "landBorders": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "specialJump": "COM"
+  }
+]
