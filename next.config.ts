@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  basePath: "/p/country-hop",
+  basePath: process.env.NEXT_BASE_PATH || "/p/country-hop",
   turbopack: {
     root: __dirname,
   },
